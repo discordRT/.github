@@ -12,11 +12,13 @@
 
 We develop `discord.rt`, a Rattle library that implements the official Discord API directly (REST v10, Gateway v10, Voice v8). `discord.rt` is maintained by developers like you—feel free to contribute!
 
+- [Discord Server]
 - [Discord API Docs]
 - [Related Libraries]
 - [GitHub Sponsors]
 - [discord.rt]
 
+[Discord Server]: https://discord.gg/dnyfmZaqFa
 [Discord API Docs]: https://docs.discord.com/developers
 [Related Libraries]: https://docs.discord.com/developers/developer-tools/community-resources#libraries
 [GitHub Sponsors]: https://github.com/sponsors/discordRT
