@@ -20,6 +20,13 @@ We develop `discord.rt`, a Rattle library that implements the official Discord A
 
 Our current project can be viewed [here][Project].
 
+### Planned
+
+- Website/blog (when available)
+- Guide/docs (when available)
+- Open Collective (if created)
+- Packages (not applicable yet; Rattle/Bazel)
+
 [Discord Server]: https://discord.gg/dnyfmZaqFa
 [Discord API Docs]: https://docs.discord.com/developers
 [Related Libraries]: https://docs.discord.com/developers/developer-tools/community-resources#libraries
