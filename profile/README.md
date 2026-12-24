@@ -1,8 +1,8 @@
 <div align="center">
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/discordrt/discord.rt/main/assets/logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/discordrt/discord.rt/main/assets/logo-light.svg" width="420" alt="discord.rt">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/discordRT/discord.rt/main/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/discordRT/discord.rt/main/assets/logo-light.svg" width="420" alt="discord.rt">
   </picture>
   <br />
   <br />
@@ -18,6 +18,6 @@ We welcome contributions, issue reports, and feedback.
 - [Discord API Docs](https://docs.discord.com/developers)
 - [Related Libraries](https://docs.discord.com/developers/developer-tools/community-resources#libraries)
 - [GitHub Sponsors](https://github.com/sponsors/ry8h)
-- [discord.rt](https://github.com/discordrt/discord.rt)
+- [discord.rt](https://github.com/discordRT/discord.rt)
 
-Issues and project tracking: [Issues](https://github.com/discordrt/discord.rt/issues) · [Projects](https://github.com/orgs/discordrt/projects)
+Issues and project tracking: [Issues](https://github.com/discordRT/discord.rt/issues) · [Projects](https://github.com/orgs/discordRT/projects)
