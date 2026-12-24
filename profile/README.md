@@ -18,10 +18,11 @@ We develop `discord.rt`, a Rattle library that implements the official Discord A
 - [GitHub Sponsors]
 - [discord.rt]
 
+Our current project can be viewed [here][Project].
+
 [Discord Server]: https://discord.gg/dnyfmZaqFa
 [Discord API Docs]: https://docs.discord.com/developers
 [Related Libraries]: https://docs.discord.com/developers/developer-tools/community-resources#libraries
 [GitHub Sponsors]: https://github.com/sponsors/discordRT
 [discord.rt]: https://github.com/discordRT/discord.rt
-
-Issues and project tracking: [Issues](https://github.com/discordRT/discord.rt/issues) · [Projects](https://github.com/orgs/discordRT/projects)
+[Project]: https://github.com/orgs/discordRT/projects/1
